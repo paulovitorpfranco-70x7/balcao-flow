@@ -36,7 +36,7 @@ flowchart LR
 
 - Usa Baileys, uma biblioteca não oficial do WhatsApp. O próximo passo é a API oficial da Meta.
 - Conversas e fila ficam em memória. Gravar o histórico no banco é a próxima etapa.
-- As regras de acesso por papel estão em revisão antes de qualquer uso comercial.
+- As regras de acesso por papel foram revisadas e testadas em um PostgreSQL local. Falta validá-las em um projeto Supabase real.
 - O servidor ainda é um arquivo único e precisa ser dividido em módulos.
 
 ## Como foi feito
